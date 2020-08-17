@@ -6,7 +6,7 @@ When a large list of hashes is provided VTTL may delay for an extended period of
 
 ## Whois lookups does not always contain information
 
-Ensure you have properly configured the fallback methods described here.
+Ensure you have properly configured the fallback methods described in the [Documentation](https://github.com/RandomRhythm/Vendor-Threat-Triage-Lookup/wiki/Documentation). 
 
 ## CPU Spikes for extended periods of time
 
