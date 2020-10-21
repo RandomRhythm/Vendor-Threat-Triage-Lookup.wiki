@@ -300,6 +300,8 @@ VT Download, VT Referrer, and VT Callback reflect the greatest number of vendor 
 
 _Category: Name/source – URL_
 
+**Validation:** Provides items such as "IOC is part of a highly visited website.",  "Akamai CDN", and "Whitelist". Highly visited sites can have malicious activity associated with them, but are not malicious themselves.
+
 **Detection Name #**
 
 Detection Name # is an array of detection names associated with the domain/IP address that was looked up. The number of columns are determined by the number of samples you set to query.
