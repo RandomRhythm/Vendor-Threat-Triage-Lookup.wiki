@@ -522,6 +522,8 @@ Debugging can be turned on by changing setting BoolDebugTrace = True within the 
 
 When a large list of hashes is provided VTTL may delay for an extended period of time, eating CPU, before providing additional prompts. This is because it is sorting through vtlist.txt to ensure there is not a mix of domains/IP and hashes as these can&#39;t be combined in spreadsheet mode.
 
+Another possibility is that a CSV file was provided to combine with. VTTL will index the CSV before begining lookups, which will take time. If it seems to be taking a long time then confirm that the CSV has both carriage return and line feed. Without both the script thinks the whole file is one line, which causes problems.
+
 ## Whois lookups does not always contain information
 
 Ensure you have properly configured the fallback methods described here.
