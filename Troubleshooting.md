@@ -4,6 +4,16 @@
 
 When a large list of hashes is provided VTTL may delay for an extended period of time, eating CPU, before providing additional prompts. This is because it is sorting through vtlist.txt to ensure there is not a mix of domains/IP and hashes as these can&#39;t be combined in spreadsheet mode.
 
+This behavior also occurs when using feeds, as those need to be loaded into memory for comparison. Loading large amounts of intel is slow, but scanning is fast once loaded. Feeds can be disabled via the INI settings:
+`MalwareFeed=False`
+`AttackerFeed=False`
+`MultiFeed=False`
+`ProxyFeed=False`
+
+## Slow scanning when using feeds
+Adding URIs to the watchlist from intel feeds adds overhead if there are a lot of URIs. To disable set the following value in vttl.ini:
+`WatchIntelURLs=False`
+
 ## Whois lookups does not always contain information
 
 Ensure you have properly configured the fallback methods described in the [Documentation](https://github.com/RandomRhythm/Vendor-Threat-Triage-Lookup/wiki/Documentation). 
