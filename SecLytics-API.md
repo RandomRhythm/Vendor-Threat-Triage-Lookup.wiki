@@ -38,7 +38,7 @@ The SecLytics API integration also makes use of the keywords watchlist. SecLytic
 VTTL will perform URL matching for URLs identified in the API response against the URL watchlist. Domain/IP addresses are checked against the IP/Domain watchlist. Actually, anything that looks like a domain name will be checked against the watchlist. The same goes for detection names and the detection name watchlist.
 
 ## Whois Column
-VTTL will use the ASN value provided by SecLytics to populate the whois column if not already populated. This is only for IP addresses and not domains. 
+VTTL will use the ASN value provided by SecLytics to populate the whois column if not already populated. If no ASN is provided in the API results then whois results are parsed to get the organization name. This is only for IP addresses and not domains. 
 
 ## Validation Column
 The AlienVault Validation column has been shorted to Validation and is now used by both AlienVault OTX and SecLytics. The SecLytics API provides whitelist information for domains and IP addresses, which will be populated in the Validation column. If AlienVault OTX already populated the Validation column, then Seclytic validation will be skipped.
